@@ -1,0 +1,6 @@
+# List of source files containing translatable strings.
+# Please keep this file sorted alphabetically.
+data/org.gnome.gpass.desktop.in
+data/org.gnome.gpass.metainfo.xml.in
+data/org.gnome.gpass.gschema.xml
+src/window.ui

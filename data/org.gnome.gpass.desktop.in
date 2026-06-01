@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=G-pass
+Exec=g-pass
+Icon=org.gnome.gpass
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=GTK;
+StartupNotify=true
+DBusActivatable=true
